@@ -20,7 +20,7 @@ ThisBuild / developers := List(
 
 val JawnVersion = "1.8.0"
 val Fs2Version = "3.16.0"
-val MunitVersion = "1.3.6"
+val MunitVersion = "1.3.7"
 val MunitCatsEffectVersion = "2.2.1"
 
 lazy val root = tlCrossRootProject.aggregate(`jawn-fs2`)
